@@ -2,7 +2,6 @@
 
 import Image from "next/image";
 import Link from "next/link";
-import Logo from "@/public/logo.png";
 import { ThemeToggle } from "@/components/ui/themeToggle";
 import { authClient } from "@/lib/auth-client";
 import { buttonVariants } from "@/components/ui/button";
@@ -26,7 +25,7 @@ export function Navbar() {
         <header className="sticky top-0 z-50 w-full border-b bg-background/95 backdrop-blur-[backdrop-filter]:bg-background/60">
             <div className="container flex min-h-16 items-center mx-auto px-4 md:px-6 lg:px-8">
                 <Link href={session ? "/courses" : "/"} className="flex items-center space-x-2 mr-4 text-lg font-bold">
-                    <Image src={Logo} alt="Lemes Logo" width={32} height={32} className="inline-block mr-2" />
+                    <Image src={process.env.NEXT_PUBLIC_LOGO_URL || "/logo.png"} alt="Lemes Logo" width={32} height={32} className="inline-block mr-2" />
                     <span className="font-bold">Lemes</span>
                 </Link>
 

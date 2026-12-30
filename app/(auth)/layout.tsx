@@ -2,7 +2,6 @@ import { buttonVariants } from "@/components/ui/button"
 import { ArrowLeft } from "lucide-react"
 import Image from "next/image"
 import Link from "next/link"
-import Logo from "@/public/logo.png"
 
 export default function AuthLayout({ children }: { children: React.ReactNode }) {
     return (
@@ -13,7 +12,7 @@ export default function AuthLayout({ children }: { children: React.ReactNode }) 
             </Link>
             <div className="flex w-full max-w-sm flex-col gap-6">
                 <Link className="flex items-center gap-2 self-center font-medium" href="/">
-                    <Image src={Logo} alt="Logo" width={32} height={32} />
+                    <Image src={process.env.NEXT_PUBLIC_LOGO_URL || "/logo.png"} alt="Logo" width={32} height={32} />
                     My LMS
                 </Link>
                 {children}

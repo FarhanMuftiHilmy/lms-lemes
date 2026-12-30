@@ -17,7 +17,6 @@ import {
 import { LayoutDashboardIcon, ListIcon, ChartBarIcon, FolderIcon, UsersIcon, CameraIcon, FileTextIcon, Settings2Icon, CircleHelpIcon, SearchIcon, DatabaseIcon, FileChartColumnIcon, FileIcon, CommandIcon } from "lucide-react"
 import Link from "next/link"
 import Image from "next/image"
-import Logo from "@/public/logo.png"
 
 const data = {
   user: {
@@ -132,7 +131,7 @@ export function AppSidebar({ ...props }: React.ComponentProps<typeof Sidebar>) {
               className="data-[slot=sidebar-menu-button]:p-1.5!"
             >
               <Link href="#">
-                <Image src={Logo} alt="Lemes Logo" className="size-5" />
+                <Image src={process.env.NEXT_PUBLIC_LOGO_URL || "/logo.png"} alt="Lemes Logo" className="size-5" width={32} height={32} />
                 <span className="text-base font-semibold">LemesLMS.</span>
               </Link>
             </SidebarMenuButton>
