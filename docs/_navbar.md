@@ -1,0 +1,4 @@
+- [Docs](README.md)
+- [Getting Started](getting-started.md)
+- [Architecture](architecture.md)
+- [GitHub](https://github.com/FarhanMuftiHilmy/lms-lemes)
